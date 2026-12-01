@@ -1,0 +1,21 @@
+project_id = "quiz-darbar"
+
+[db.seed]
+enabled = false
+
+[auth]
+site_url = "http://127.0.0.1:5173"
+additional_redirect_urls = ["http://127.0.0.1:5173"]
+enable_signup = false
+
+[functions.studio]
+verify_jwt = false
+
+[functions.pilot-invite]
+verify_jwt = false
+
+[functions.checkout]
+verify_jwt = false
+
+[functions.razorpay-webhook]
+verify_jwt = false
